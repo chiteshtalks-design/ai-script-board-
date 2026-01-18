@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Script Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="sidebar">
+  <button id="addTab">▭</button>
+  <button id="micBtn">🎙️</button>
+  <button id="textBtn">T</button>
+  <button id="linkBtn">🔗</button>
+  <button id="galleryBtn">🖼️</button>
+  <button id="genBtn">⚡</button>
+</div>
+
+<div class="main">
+  <div id="tabs" class="tabs"></div>
+  <div id="pages" class="pages"></div>
+
+  <div class="generator">
+    <select id="model">
+      <option>ChatGPT-5</option>
+      <option>Claude 4 Sonnet</option>
+      <option>Gemini 2.5 Pro</option>
+    </select>
+    <button id="generate">Generate</button>
+    <pre id="output"></pre>
+  </div>
+</div>
+
+<!-- LINK PANEL -->
+<div id="linkPanel" class="link-panel hidden">
+  <div class="lp-head">
+    <span>Add Video</span>
+    <button id="closeLink">✕</button>
+  </div>
+  <input id="videoLink" placeholder="Paste YouTube link">
+  <button id="addVideo">Add</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
